@@ -1,0 +1,12 @@
+{
+  "name": "koni-id",
+  "version": "0.1.0",
+  "description": "Sign users in through Koni-ID, protect an API with its tokens, and review an integration.",
+  "author": {
+    "name": "Koniverse",
+    "url": "https://github.com/Koniverse"
+  },
+  "repository": "https://github.com/Koniverse/koni-claude-marketplace",
+  "license": "MIT",
+  "keywords": ["koni-id", "openid-connect", "oauth", "authentication"]
+}

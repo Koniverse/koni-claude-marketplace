@@ -1,0 +1,15 @@
+{
+  "name": "koniverse",
+  "description": "Claude Code plugins for the teams of Koni products.",
+  "owner": {
+    "name": "Koniverse",
+    "url": "https://github.com/Koniverse"
+  },
+  "plugins": [
+    {
+      "name": "koni-id",
+      "source": "./plugins/koni-id",
+      "description": "Sign users in through Koni-ID, protect an API with its tokens, and review an integration."
+    }
+  ]
+}
