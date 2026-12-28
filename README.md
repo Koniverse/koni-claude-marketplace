@@ -52,7 +52,11 @@ You need Claude Code, and no access to anything else: this repository is public.
 }
 ```
 
-Claude Code uses it once a person has trusted the folder. If `/plugin` then says that the plugin is not installed on their machine, they run `claude plugin install koni-id@koniverse --scope project`.
+Claude Code reads it only after a person has trusted the folder. If the plugin is not there then, they run this in the repository, with Claude Code 2.1.275 or later. It changes no file of the repository:
+
+```sh
+claude plugin install koni-id --marketplace Koniverse/koni-claude-marketplace --scope project
+```
 
 ### Update it
 
