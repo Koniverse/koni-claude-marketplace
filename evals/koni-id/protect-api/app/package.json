@@ -1,0 +1,11 @@
+{
+  "name": "@kite/api",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "@hono/node-server": "^1.19.0",
+    "@koniverse/koni-id-sdk": "^0.1.0",
+    "hono": "^4.10.0"
+  }
+}
