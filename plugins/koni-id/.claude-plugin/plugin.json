@@ -1,6 +1,6 @@
 {
   "name": "koni-id",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Sign users in through Koni-ID, protect an API with its tokens, and review an integration.",
   "author": {
     "name": "Koniverse",

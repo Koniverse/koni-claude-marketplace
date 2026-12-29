@@ -608,7 +608,10 @@ Otherwise you connect each of them to their Koni account, once. Koni-ID has no p
 2. Close your own sign-up on the day you offer Koni-ID. New users come through Koni-ID only.
 3. Choose the day your old sign-in ends, and tell your users in advance.
 4. Be ready for an outage. From the day you offer Koni-ID, your existing users need it too: while it is out of reach, nobody can sign in anew.
-5. **If your users can turn on a second factor, wait until Koni-ID has one.** Once a user is connected, only Koni-ID signs them in, and your second factor no longer protects them.
+5. **If your users can turn on a second factor, send those users to Koni-ID's.** Once a user is connected, only Koni-ID signs them in, and your second factor no longer protects their sign-in. Koni-ID's is a code from an authenticator app:
+   - **It protects signing in with a password, and nothing else.** An email code, Google and a wallet sign in without it. So does the password on a device that the user chose to trust, for 30 days after its last sign-in.
+   - **Each user turns it on themselves**, at `<issuer>/account/sign-in-methods`, once their Koni account has a password. Your second factor does not move to Koni-ID. When you connect a user who has yours on, tell them so and link to that page.
+   - **Tokens do not tell** whether a user has it on, or whether a code was asked for. Before a sensitive action, ask for your own second factor.
 
 **A user signs in the old way:**
 

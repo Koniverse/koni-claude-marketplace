@@ -53,7 +53,7 @@ Read **5. Keep users signed in**, the part with the SDK or the one without. This
 
 Read **6. Users and their profile**. Find users by `sub`. A user may have no `name`.
 
-If the product has users already, read *Your product already has users* in full before you write anything, and follow its table case by case. Closing the old sign-up, the day the old sign-in ends, and a second factor are the product team's decisions: ask.
+If the product has users already, read *Your product already has users* in full before you write anything, and follow its table case by case. Closing the old sign-up and the day the old sign-in ends are the product team's decisions: ask. Ask too whether users can turn on a second factor in the product. If they can, do what *Prepare* says of it: tell those users where to turn on Koni-ID's, and keep the product's own before a sensitive action.
 
 ### 6. Sign-out
 
