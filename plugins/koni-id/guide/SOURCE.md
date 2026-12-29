@@ -5,7 +5,7 @@
 | | |
 | --- | --- |
 | Package | `@koniverse/koni-id-sdk` |
-| Version | `0.1.1` |
-| Integrity | `sha512-u5aazhyY1Gqgke6gf9xhdy8HAjdQtvnQcJNbpJpwkprXu94dIOXbS5BB551Wed+b74uFkbXhBmMQh85e7WJPEQ==` |
-| Koni-ID tag | `sdk-v0.1.1` |
-| Koni-ID commit | `2ab4f786f4b412471fed5443400562a60d187560` |
+| Version | `0.1.2` |
+| Integrity | `sha512-4xEyyMxkO25d2aBZLHq9UMPmT1cHFhlnoASwAFJjMJLW7oVuP0OUOXyi70Y8I/Ivdi8B1yGfcw573cjmiHI+Rg==` |
+| Koni-ID tag | `sdk-v0.1.2` |
+| Koni-ID commit | `4a280ae33f17cbb8f341eac4474d31e628d07ca1` |
