@@ -15,6 +15,8 @@ You can use Koni-ID in two ways, and each part of this guide covers both:
 
 **This guide is also in the SDK's package**, as `INTEGRATION.md`. That copy is the one for the version you installed.
 
+**If your team writes its code with Claude Code**, install the plugin `koni-id`. Claude then follows this guide while it writes your integration, and can review the one you have. Run `/plugin marketplace add Koniverse/koni-claude-marketplace`, then `/plugin install koni-id@koniverse`. [The plugin's page](https://github.com/Koniverse/koni-claude-marketplace) says how to install it for a whole team and how to update it.
+
 ## 1. Choose your path
 
 | Your application | Client type | Use |
