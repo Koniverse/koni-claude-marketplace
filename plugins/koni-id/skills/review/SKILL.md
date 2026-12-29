@@ -43,7 +43,7 @@ Go through the table, and look at the code for each row that applies. The guide 
 | How the server stops: running requests end first | 5 |
 | `getAccessToken` or `getProfile` called while a user is active; `signed_out` ends the session; `unavailable` does not, and has a limit | 5 |
 | Users found by `sub`, never by email. A user without a `name`. No unique constraint on the email | 6 |
-| Existing users: the cases of the table, a stored `sub` never replaced, the confirmation, the old sign-in turned off | 6 |
+| Existing users: the cases of the table, a stored `sub` never replaced, the confirmation, the old sign-in turned off. If the product has a second factor: its users are told that it does not move and where to turn on Koni-ID's, and the product still asks for its own before a sensitive action | 6 |
 | Sign-out: the order of its steps, a `POST` protected from other sites, works while Koni-ID is out of reach | 7 |
 | The API: `allowedClients` or `azp`, the audience, the scopes, the type of the token, a service's token taken for a user's | 8 |
 | Sensitive calls: `introspection`, and a limit for each user before it | 8 |
